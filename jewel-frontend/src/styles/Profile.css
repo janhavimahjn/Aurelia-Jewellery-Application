@@ -1,0 +1,379 @@
+
+/* AURELIA CUSTOMER PROFILE */
+
+.aurelia-profile-page {
+  padding-top: 48px;
+  padding-bottom: 80px;
+  color: #3a3027;
+}
+
+.aurelia-profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.aurelia-profile-kicker {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #8c7553;
+  margin-bottom: 10px;
+}
+
+.aurelia-profile-header h1 {
+  font-size: 34px;
+  font-weight: 600;
+  margin: 0 0 8px;
+}
+
+.aurelia-profile-header p,
+.aurelia-profile-section-heading p {
+  color: #8b8176;
+  font-size: 14px;
+  margin: 0;
+}
+
+.aurelia-profile-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #8c7553;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.aurelia-profile-panel {
+  background: #fff;
+  border: 1px solid #eee7dd;
+  border-radius: 16px;
+  padding: 30px;
+  margin-bottom: 26px;
+}
+
+.aurelia-profile-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 26px;
+}
+
+.aurelia-profile-heading-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  background: #f3ede4;
+  color: #8c7553;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.aurelia-profile-section-heading h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 5px;
+}
+
+.aurelia-profile-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.aurelia-profile-field {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 8px;
+}
+
+.aurelia-profile-field.full-width {
+  grid-column: 1 / -1;
+}
+
+.aurelia-profile-field label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #514538;
+}
+
+.aurelia-profile-field input {
+  width: 100%;
+  padding: 13px 15px;
+  background: #fff;
+  border: 1px solid #e6ded3;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #3a3027;
+  outline: none;
+  transition: border-color .2s;
+}
+
+.aurelia-profile-field input:focus {
+  border-color: #8c7553;
+  box-shadow: 0 0 0 3px #8c75531a;
+}
+
+.aurelia-profile-field input[readonly] {
+  background: #f8f6f3;
+  color: #8b8176;
+}
+
+.aurelia-profile-field small {
+  color: #999087;
+  font-size: 12px;
+}
+
+.aurelia-profile-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.aurelia-profile-primary-btn,
+.aurelia-profile-secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all .2s;
+}
+
+.aurelia-profile-primary-btn {
+  background: #8c7553;
+  border: 1px solid #8c7553;
+  color: white;
+}
+
+.aurelia-profile-primary-btn:hover {
+  background: #705a3e;
+}
+
+.aurelia-profile-secondary-btn {
+  background: white;
+  border: 1px solid #ded4c8;
+  color: #625447;
+}
+
+.aurelia-profile-primary-btn:disabled,
+.aurelia-profile-secondary-btn:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
+
+.aurelia-profile-address-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.aurelia-profile-address-header
+.aurelia-profile-section-heading {
+  margin-bottom: 0;
+}
+
+/* ADDRESS FORM */
+
+.aurelia-address-form {
+  background: #faf8f5;
+  border: 1px solid #e9e1d5;
+  border-radius: 14px;
+  padding: 25px;
+  margin: 25px 0;
+}
+
+.aurelia-address-form-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.aurelia-address-form-heading h3 {
+  font-size: 19px;
+  margin: 0;
+}
+
+.aurelia-profile-icon-btn {
+  border: none;
+  background: transparent;
+  color: #8c7553;
+  cursor: pointer;
+}
+
+.aurelia-address-default-check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 22px;
+  font-size: 13px;
+  color: #514538;
+}
+
+.aurelia-address-default-check input {
+  accent-color: #8c7553;
+}
+
+/* ADDRESS CARDS */
+
+.aurelia-address-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.aurelia-address-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 23px;
+  background: #fff;
+  border: 1px solid #eae3d9;
+  border-radius: 14px;
+}
+
+.aurelia-address-card.is-default {
+  background: #fdfaf6;
+  border-color: #bba482;
+}
+
+.aurelia-address-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.aurelia-address-card-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: #f0e8dc;
+  color: #8c7553;
+}
+
+.aurelia-address-default-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 10px;
+  background: #f0e8dc;
+  color: #806744;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.aurelia-address-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 13px;
+}
+
+.aurelia-address-card strong {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.aurelia-address-card p {
+  color: #7b7065;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 10px;
+  overflow-wrap: anywhere;
+}
+
+.aurelia-address-card small {
+  font-size: 13px;
+  color: #514538;
+}
+
+.aurelia-address-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 22px;
+}
+
+.aurelia-address-card-actions button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid #e4dacf;
+  background: white;
+  color: #8c7553;
+  border-radius: 7px;
+  padding: 9px 12px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.aurelia-address-card-actions button:hover {
+  background: #f3ede4;
+}
+
+.aurelia-address-card-actions button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+.aurelia-profile-empty,
+.aurelia-profile-loading {
+  text-align: center;
+  padding: 55px 20px;
+  color: #9b9187;
+}
+
+.aurelia-profile-empty h3 {
+  font-size: 18px;
+  color: #3a3027;
+  margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+  .aurelia-profile-page {
+    padding-top: 25px;
+  }
+
+  .aurelia-profile-header h1 {
+    font-size: 27px;
+  }
+
+  .aurelia-profile-panel {
+    padding: 20px;
+  }
+
+  .aurelia-profile-form-grid,
+  .aurelia-address-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .aurelia-profile-field.full-width {
+    grid-column: auto;
+  }
+
+  .aurelia-address-form {
+    padding: 18px;
+  }
+}

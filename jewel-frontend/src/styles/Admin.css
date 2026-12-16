@@ -1,0 +1,779 @@
+
+/* AURELIA ADMIN THEME */
+
+.aurelia-admin-page {
+  max-width: 1280px;
+  padding: 48px 20px 90px;
+  color: #30271f;
+}
+
+.aurelia-admin-kicker {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #a48b68;
+  text-transform: uppercase;
+}
+
+.aurelia-admin-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.aurelia-admin-header h1 {
+  margin: 10px 0;
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 500;
+  color: #30271f;
+}
+
+.aurelia-admin-header p {
+  margin: 0;
+  color: #8b7e71;
+  font-size: 14px;
+}
+
+.aurelia-admin-outline-btn,
+.aurelia-admin-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 19px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.aurelia-admin-outline-btn {
+  border: 1px solid #ded2c3;
+  background: white;
+  color: #6f5a43;
+}
+
+.aurelia-admin-primary-btn {
+  border: 1px solid #30271f;
+  background: #30271f;
+  color: white;
+}
+
+.aurelia-admin-outline-btn:hover,
+.aurelia-admin-primary-btn:hover {
+  transform: translateY(-1px);
+}
+
+.aurelia-admin-outline-btn:disabled,
+.aurelia-admin-primary-btn:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+.aurelia-admin-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+  margin-bottom: 30px;
+}
+
+.aurelia-admin-stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  padding: 25px;
+  border: 1px solid #eee8df;
+  border-radius: 17px;
+  background: #f9f7f3;
+}
+
+.aurelia-admin-stat-icon,
+.aurelia-admin-nav-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border-radius: 12px;
+  background: #ede6db;
+  color: #8c7553;
+}
+
+.aurelia-admin-stat-card > span {
+  font-size: 13px;
+  color: #827568;
+}
+
+.aurelia-admin-stat-card > strong {
+  font-size: 27px;
+  color: #30271f;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.aurelia-admin-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 23px;
+}
+
+.aurelia-admin-section-heading h2 {
+  margin: 8px 0 0;
+  font-family: Georgia, serif;
+  font-size: 26px;
+  font-weight: 500;
+}
+
+.aurelia-admin-nav-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.aurelia-admin-nav-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 30px;
+  border: 1px solid #eee8df;
+  border-radius: 17px;
+  background: #fff;
+  color: inherit;
+  text-decoration: none;
+  transition: .2s ease;
+}
+
+.aurelia-admin-nav-card:hover {
+  transform: translateY(-3px);
+  border-color: #cbb89f;
+  box-shadow: 0 12px 30px rgba(48,39,31,.07);
+}
+
+.aurelia-admin-nav-card h3 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 23px;
+  color: #30271f;
+}
+
+.aurelia-admin-nav-card p {
+  color: #8b7e71;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.aurelia-admin-nav-card > span,
+.aurelia-admin-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #8c7553;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.aurelia-admin-overview-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.aurelia-admin-panel {
+  padding: 27px;
+  margin-bottom: 24px;
+  border: 1px solid #eee8df;
+  border-radius: 17px;
+  background: #fff;
+}
+
+.aurelia-admin-panel h3 {
+  margin-bottom: 22px;
+  font-family: Georgia, serif;
+  font-size: 23px;
+}
+
+.aurelia-admin-summary-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 15px 0;
+  border-bottom: 1px solid #f1ece5;
+}
+
+.aurelia-admin-summary-row span,
+.aurelia-admin-alert-text,
+.aurelia-admin-success-text {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #827568;
+  font-size: 13px;
+}
+
+.aurelia-admin-summary-row strong {
+  font-size: 18px;
+}
+
+.aurelia-admin-text-link {
+  margin-top: 22px;
+}
+
+.aurelia-admin-alert-text {
+  color: #a77735;
+}
+
+.aurelia-admin-success-text {
+  color: #408154;
+}
+
+.aurelia-product-form-panel {
+  margin-bottom: 28px;
+}
+
+.aurelia-product-form-panel .form-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #6d6053;
+}
+
+.aurelia-product-form-panel .form-control,
+.aurelia-product-form-panel .form-select {
+  border: 1px solid #e7dfd5;
+  border-radius: 9px;
+  padding: 12px;
+  font-size: 14px;
+}
+
+.aurelia-product-form-panel .form-control:focus,
+.aurelia-product-form-panel .form-select:focus {
+  border-color: #a48b68;
+  box-shadow: 0 0 0 3px rgba(164,139,104,.12);
+}
+
+.aurelia-admin-image-preview {
+  width: 130px;
+  height: 130px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #f6f2ec;
+}
+
+.aurelia-admin-image-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.aurelia-admin-toolbar {
+  display: flex;
+  gap: 13px;
+  margin-bottom: 25px;
+}
+
+.aurelia-admin-search {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 10px;
+  padding: 0 15px;
+  border: 1px solid #e7dfd5;
+  border-radius: 10px;
+  color: #8c7553;
+  min-width: 0;
+}
+
+.aurelia-admin-search input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  padding: 13px 0;
+  font-size: 13px;
+}
+
+.aurelia-admin-toolbar select {
+  padding: 12px;
+  border: 1px solid #e7dfd5;
+  border-radius: 10px;
+  background: white;
+  color: #6d6053;
+  font-size: 13px;
+}
+
+.aurelia-admin-table {
+  margin: 0;
+}
+
+.aurelia-admin-table thead th {
+  padding: 15px;
+  background: #f8f6f2;
+  color: #716454;
+  font-size: 12px;
+  font-weight: 600;
+  border-bottom: 1px solid #eee8df;
+}
+
+.aurelia-admin-table tbody td {
+  padding: 16px 15px;
+  color: #6d6053;
+  font-size: 13px;
+  border-bottom: 1px solid #f1ece5;
+}
+
+.aurelia-admin-product-cell {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 190px;
+}
+
+.aurelia-admin-product-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #f6f2ec;
+  color: #a48b68;
+}
+
+.aurelia-admin-product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.aurelia-admin-product-cell strong,
+.aurelia-admin-product-cell small {
+  display: block;
+}
+
+.aurelia-admin-product-cell strong {
+  color: #30271f;
+  font-size: 13px;
+}
+
+.aurelia-admin-product-cell small {
+  margin-top: 5px;
+  color: #9c9186;
+}
+
+.aurelia-admin-stock {
+  display: inline-block;
+  padding: 7px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.aurelia-admin-stock.available {
+  background: #e8f3e9;
+  color: #408154;
+}
+
+.aurelia-admin-stock.low {
+  background: #fff1d9;
+  color: #a77735;
+}
+
+.aurelia-admin-stock.out {
+  background: #fae8e7;
+  color: #b54c46;
+}
+
+.aurelia-admin-action-group {
+  display: flex;
+  gap: 8px;
+}
+
+.aurelia-admin-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  border: 1px solid #e7dfd5;
+  border-radius: 9px;
+  background: white;
+  color: #8c7553;
+  cursor: pointer;
+}
+
+.aurelia-admin-icon-btn.danger {
+  color: #b54c46;
+}
+
+.aurelia-admin-icon-btn:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+.aurelia-admin-empty {
+  padding: 60px 20px;
+  text-align: center;
+  background: #faf8f5;
+  border-radius: 14px;
+  color: #8b7e71;
+  font-size: 14px;
+}
+
+/* ORDERS */
+
+.aurelia-admin-order-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.aurelia-admin-order-card {
+  border: 1px solid #eee8df;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.aurelia-admin-order-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 20px 24px;
+  background: #faf8f5;
+}
+
+.aurelia-admin-order-top h3 {
+  margin: 0 0 8px;
+  font-family: Georgia, serif;
+  font-size: 21px;
+}
+
+.aurelia-admin-order-top > div > span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #8b7e71;
+  font-size: 12px;
+}
+
+.aurelia-admin-order-status {
+  padding: 8px 13px;
+  border-radius: 30px;
+  background: #f1e8db;
+  color: #8c7553;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.aurelia-admin-order-status.status-shipped {
+  background: #e8effa;
+  color: #4c73a7;
+}
+
+.aurelia-admin-order-status.status-delivered {
+  background: #e8f3e9;
+  color: #408154;
+}
+
+.aurelia-admin-order-status.status-cancelled {
+  background: #fae8e7;
+  color: #b54c46;
+}
+
+.aurelia-admin-order-body {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr .8fr;
+  gap: 25px;
+  padding: 24px;
+}
+
+.aurelia-admin-order-body h4 {
+  margin-bottom: 14px;
+  color: #30271f;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.aurelia-admin-order-body strong {
+  color: #30271f;
+}
+
+.aurelia-admin-order-body p {
+  margin: 8px 0;
+  color: #817569;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.aurelia-admin-address {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.aurelia-admin-order-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+
+.aurelia-admin-order-item small {
+  color: #9c9186;
+}
+
+.aurelia-admin-payment {
+  text-align: right;
+}
+
+.aurelia-admin-payment > span {
+  color: #817569;
+  font-size: 12px;
+}
+
+.aurelia-admin-payment > strong {
+  display: block;
+  margin: 8px 0;
+  font-size: 23px;
+}
+
+.aurelia-admin-paid {
+  color: #408154;
+}
+
+.aurelia-admin-pending {
+  color: #a77735;
+}
+
+.aurelia-admin-order-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 17px 24px;
+  border-top: 1px solid #eee8df;
+}
+
+.aurelia-admin-order-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 11px 18px;
+  border: none;
+  border-radius: 9px;
+  background: #30271f;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.aurelia-admin-order-actions button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+.aurelia-admin-complete,
+.aurelia-admin-cancelled,
+.aurelia-admin-legacy {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.aurelia-admin-complete {
+  color: #408154;
+}
+
+.aurelia-admin-cancelled {
+  color: #b54c46;
+}
+
+.aurelia-admin-legacy {
+  color: #9c9186;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+  .aurelia-admin-stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .aurelia-admin-order-body {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .aurelia-admin-payment {
+    text-align: left;
+  }
+}
+
+@media (max-width: 650px) {
+  .aurelia-admin-page {
+    padding: 25px 12px 60px;
+  }
+
+  .aurelia-admin-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .aurelia-admin-stat-grid {
+    gap: 10px;
+  }
+
+  .aurelia-admin-stat-card {
+    padding: 16px;
+  }
+
+  .aurelia-admin-stat-card > strong {
+    font-size: 20px;
+  }
+
+  .aurelia-admin-nav-grid,
+  .aurelia-admin-overview-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .aurelia-admin-panel {
+    padding: 18px;
+  }
+
+  .aurelia-admin-toolbar {
+    flex-direction: column;
+  }
+
+  .aurelia-admin-search {
+    min-height: 45px;
+  }
+
+  .aurelia-admin-order-body {
+    grid-template-columns: 1fr;
+    padding: 18px;
+  }
+
+  .aurelia-admin-order-top {
+    padding: 17px;
+  }
+
+  .aurelia-admin-order-actions {
+    padding: 17px;
+  }
+}
+
+
+/* CATEGORY MANAGEMENT */
+
+.aurelia-category-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.aurelia-category-item {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 16px 18px;
+  border: 1px solid #eee6dc;
+  border-radius: 12px;
+  background: #faf8f5;
+  transition: all 0.2s ease;
+}
+
+.aurelia-category-item:hover {
+  border-color: #c8b59c;
+  background: #f6f0e8;
+}
+
+.aurelia-category-item strong {
+  color: #473a2e;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.aurelia-category-item small {
+  color: #8b7e71;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .aurelia-category-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .aurelia-category-list {
+    grid-template-columns: 1fr;
+  }
+}
+.aurelia-category-chip {
+  display: inline-block;
+  padding: 7px 14px;
+  background: #f6f0e8;
+  color: #8c7553;
+  border: 1px solid #e8ddce;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* ORDER TRACKING BUTTON */
+
+.aurelia-admin-tracking-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  padding: 10px 18px;
+
+  border: 1px solid #8c7553;
+  border-radius: 6px;
+
+  background: #f9f5ef;
+  color: #8c7553;
+
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition: all 0.2s ease;
+}
+
+.aurelia-admin-tracking-btn:hover {
+  background: #8c7553;
+  color: #ffffff;
+  border-color: #8c7553;
+}
+
+.aurelia-admin-tracking-btn:focus-visible {
+  outline: 2px solid #8c7553;
+  outline-offset: 3px;
+}
+
+@media (max-width: 768px) {
+  .aurelia-admin-tracking-btn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,1993 @@
+
+/* ==========================================
+   MY ORDERS - CARD STYLING
+========================================== */
+
+.aurelia-order-card-header h2 {
+  font-size: 23px;
+  margin: 7px 0 10px;
+  color: #302b26;
+}
+
+.aurelia-order-card-header p {
+  color: #81766b;
+}
+
+.aurelia-card-status {
+  background: #e8f1e5;
+  color: #447049;
+}
+
+.aurelia-card-status.is-cancelled {
+  background: #f9e8e8;
+  color: #a84848;
+}
+
+.aurelia-order-card-body {
+  padding: 26px 32px 30px;
+}
+
+.aurelia-order-meta-grid {
+  margin-top: 24px;
+}
+
+.aurelia-order-meta-grid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  background: #faf8f5;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #f0ebe4;
+}
+
+.aurelia-order-meta-grid span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  color: #8b8175;
+}
+
+.aurelia-order-meta-grid strong {
+  font-size: 14px;
+}
+
+.aurelia-order-meta-grid small {
+  font-size: 12px;
+}
+
+.aurelia-order-actions {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 25px;
+  padding-top: 24px;
+  border-top: 1px solid #eee8df;
+}
+
+.aurelia-order-action-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.aurelia-empty-state {
+  text-align: center;
+  padding: 75px 20px;
+  color: #81766b;
+}
+
+.aurelia-empty-state h2 {
+  color: #302b26;
+  margin-top: 20px;
+}
+
+/* ==========================================
+   RECEIPT BUTTONS
+========================================== */
+
+.receipt-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.receipt-modern-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 43px;
+  padding: 11px 19px;
+  border-radius: 10px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.1px;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    border-color 0.2s,
+    box-shadow 0.2s,
+    transform 0.2s;
+}
+
+.receipt-view-btn {
+  background: #fff;
+  color: #403329;
+  border: 1px solid #e6dfd7;
+}
+
+.receipt-view-btn:hover {
+  background: #faf7f2;
+  border-color: #c8b8a5;
+  transform: translateY(-1px);
+}
+
+.receipt-download-btn {
+  background: #403329;
+  color: #fff;
+  border: 1px solid #403329;
+}
+
+.receipt-download-btn:hover {
+  background: #5c4938;
+  border-color: #5c4938;
+  color: #fff;
+  box-shadow: 0 5px 14px rgba(64, 51, 41, 0.15);
+  transform: translateY(-1px);
+}
+
+.receipt-modern-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.receipt-modern-btn:focus-visible,
+.receipt-close:focus-visible {
+  outline: 3px solid #c5a67a;
+  outline-offset: 3px;
+}
+
+.receipt-spinner {
+  animation: receipt-spin 0.8s linear infinite;
+}
+
+@keyframes receipt-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.receipt-error {
+  margin-top: 12px;
+  padding: 12px 16px;
+  background: #fff1f0;
+  color: #a32626;
+  border: 1px solid #f1c5c5;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+/* ==========================================
+   PDF PREVIEW MODAL
+========================================== */
+
+.receipt-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(24, 20, 17, 0.72);
+  backdrop-filter: blur(5px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.receipt-modal {
+  width: min(100%, 920px);
+  height: min(90vh, 960px);
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.22);
+}
+
+.receipt-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 24px;
+  background: #fff;
+  border-bottom: 1px solid #eee8e2;
+}
+
+.receipt-modal-title {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.receipt-file-icon {
+  width: 42px;
+  height: 42px;
+  background: #f7f2ec;
+  color: #604c35;
+  border-radius: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.receipt-modal-title h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 21px;
+  font-weight: 600;
+  color: #403329;
+  margin: 0;
+}
+
+.receipt-modal-title p {
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  color: #8c8176;
+  margin: 4px 0 0;
+}
+
+.receipt-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: #f8f6f3;
+  color: #604c35;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.receipt-close:hover {
+  background: #eee5da;
+}
+
+.receipt-pdf-container {
+  flex: 1;
+  min-height: 0;
+  padding: 16px;
+  background: #f0eeeb;
+}
+
+.receipt-pdf-frame {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: none;
+  background: #fff;
+  border-radius: 8px;
+}
+
+.receipt-modal-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 24px;
+  background: #fff;
+  border-top: 1px solid #eee8e2;
+}
+
+.receipt-modal-footer span {
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  color: #8c8176;
+}
+
+/* ==========================================
+   PAYMENT RECOVERY AND STATUS
+========================================== */
+
+.retry-payment-container,
+.check-payment-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.retry-payment-btn,
+.check-payment-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 11px 18px;
+  min-height: 43px;
+  border-radius: 10px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.retry-payment-btn {
+  border: 1px solid #b18a50;
+  background: #faf5eb;
+  color: #604c35;
+}
+
+.retry-payment-btn:hover:not(:disabled) {
+  background: #b18a50;
+  color: #fff;
+}
+
+.check-payment-btn {
+  border: 1px solid #d7c8b5;
+  background: #fff;
+  color: #403329;
+}
+
+.check-payment-btn:hover:not(:disabled) {
+  border-color: #b18a50;
+  background: #faf5eb;
+}
+
+.retry-payment-btn:disabled,
+.check-payment-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.retry-payment-error,
+.check-payment-error {
+  max-width: 340px;
+  margin: 0;
+  color: #a32626;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.check-payment-message {
+  max-width: 320px;
+  margin: 0;
+  color: #28754b;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.payment-recovery-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+/* ==========================================
+   ORDER CANCELLATION
+========================================== */
+
+.cancel-order-container {
+  margin-top: 16px;
+  margin-bottom: 12px;
+}
+
+.cancel-order-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 18px;
+  background: transparent;
+  color: #a83f39;
+  border: 1px solid #c86b65;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.cancel-order-btn:hover {
+  background: #fff0ee;
+  border-color: #a83f39;
+}
+
+.cancel-order-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.cancel-order-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  max-width: 460px;
+  padding: 14px;
+  border: 1px solid #e8d7b4;
+  border-radius: 10px;
+  background: #fffaf0;
+  color: #795b28;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.cancel-order-notice svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.cancel-order-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.cancel-order-dialog {
+  width: 100%;
+  max-width: 440px;
+  padding: 32px;
+  border-radius: 16px;
+  background: #fff;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.cancel-order-dialog p {
+  line-height: 1.6;
+}
+
+.cancel-order-spinner {
+  animation: cancel-order-spin 1s linear infinite;
+}
+
+@keyframes cancel-order-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ==========================================
+   ORIGINAL ORDER DETAILS COMPATIBILITY
+========================================== */
+
+.aurelia-order-page {
+  max-width: 980px;
+  margin: 0 auto;
+  border: 1px solid #eee8df;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 12px 45px rgba(48, 43, 36, 0.06);
+}
+
+.aurelia-order-hero {
+  padding: 38px;
+  background: #302b26;
+  color: #fff;
+}
+
+.aurelia-eyebrow {
+  color: #d5b990;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.aurelia-order-hero h1 {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.aurelia-order-hero p {
+  color: #d5c9ba;
+  font-size: 13px;
+}
+
+.aurelia-order-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(218, 235, 214, 0.12);
+  color: #c5e7c5;
+  padding: 10px 17px;
+  border: 1px solid rgba(197, 231, 197, 0.25);
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.aurelia-order-body {
+  padding: 34px 38px;
+}
+
+.aurelia-order-section {
+  padding: 25px 0;
+  border-bottom: 1px solid #eee8df;
+}
+
+.aurelia-order-section:first-child {
+  padding-top: 0;
+}
+
+.aurelia-order-section:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.aurelia-order-section h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #302b26;
+}
+
+.aurelia-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.aurelia-section-heading h3 {
+  margin: 0;
+}
+
+.aurelia-section-heading > span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #81796e;
+  font-size: 12px;
+}
+
+.aurelia-order-product {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 15px 0;
+}
+
+.aurelia-product-image {
+  width: 100px;
+  height: 110px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: #f6f1e9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #8c7553;
+  overflow: hidden;
+}
+
+.aurelia-product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.aurelia-order-product h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.aurelia-order-product p {
+  color: #81796e;
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.aurelia-order-product > strong {
+  white-space: nowrap;
+}
+
+.aurelia-order-total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 23px 0 0;
+  margin-top: 12px;
+  border-top: 1px solid #eee8df;
+}
+
+.aurelia-order-total span {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.aurelia-order-total strong {
+  font-size: 24px;
+  color: #302b26;
+}
+
+.aurelia-tracking {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  position: relative;
+  gap: 10px;
+}
+
+.aurelia-tracking::before {
+  content: "";
+  position: absolute;
+  height: 2px;
+  background: #e8e2d9;
+  top: 23px;
+  left: 16%;
+  right: 16%;
+}
+
+.aurelia-tracking-step {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  color: #8a8379;
+}
+
+.aurelia-tracking-icon {
+  height: 46px;
+  width: 46px;
+  border-radius: 50%;
+  background: #f2f0ed;
+  color: #999187;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.aurelia-tracking-step.completed .aurelia-tracking-icon {
+  background: #e8eedc;
+  color: #50734a;
+}
+
+.aurelia-tracking-step.completed {
+  color: #302b26;
+  font-weight: 600;
+}
+
+.aurelia-detail-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  color: #8c7553;
+}
+
+.aurelia-detail-heading h3 {
+  margin: 0;
+}
+
+.aurelia-order-section p {
+  line-height: 1.7;
+}
+
+.aurelia-paid {
+  color: #39804b;
+  font-weight: 600;
+}
+
+.aurelia-pending {
+  color: #ad782d;
+  font-weight: 600;
+}
+
+.aurelia-cod-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 20px;
+  margin: 20px 0 0;
+  background: #f8f5ee;
+  border: 1px solid #eee6d8;
+  border-radius: 12px;
+  color: #65543d;
+}
+
+.aurelia-cod-notice p {
+  margin-top: 6px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+  .aurelia-detail-hero,
+  .aurelia-detail-content,
+  .aurelia-order-card-header,
+  .aurelia-order-card-body {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .aurelia-hero-content,
+  .aurelia-orders-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .aurelia-info-grid,
+  .aurelia-order-meta-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .aurelia-line-item {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .aurelia-line-image {
+    width: 80px;
+    height: 92px;
+  }
+
+  .aurelia-line-price {
+    margin-left: auto;
+  }
+
+  .aurelia-total-bar strong {
+    font-size: 19px;
+  }
+
+  .aurelia-order-actions {
+    align-items: stretch;
+  }
+
+  .aurelia-order-action-group,
+  .receipt-actions {
+    width: 100%;
+  }
+
+  .receipt-modern-btn {
+    flex: 1;
+  }
+
+  .aurelia-order-hero,
+  .aurelia-order-body {
+    padding: 24px 20px;
+  }
+
+  .aurelia-order-hero h1 {
+    font-size: 26px;
+  }
+
+  .aurelia-order-product {
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .aurelia-product-image {
+    width: 80px;
+    height: 90px;
+  }
+
+  .aurelia-order-total strong {
+    font-size: 20px;
+  }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 600px) {
+  .receipt-actions {
+    width: 100%;
+    gap: 8px;
+  }
+
+  .receipt-actions .receipt-modern-btn {
+    flex: 1;
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+
+  .receipt-modal-overlay {
+    padding: 8px;
+  }
+
+  .receipt-modal {
+    width: 100%;
+    height: 95vh;
+    border-radius: 12px;
+  }
+
+  .receipt-modal-header {
+    padding: 14px;
+  }
+
+  .receipt-modal-title h3 {
+    font-size: 18px;
+  }
+
+  .receipt-modal-title p {
+    font-size: 11px;
+  }
+
+  .receipt-file-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .receipt-pdf-container {
+    padding: 6px;
+  }
+
+  .receipt-modal-footer {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 12px;
+  }
+
+  .receipt-modal-footer span {
+    text-align: center;
+  }
+
+  .cancel-order-dialog {
+    padding: 24px 18px;
+  }
+
+  .cancel-order-notice {
+    font-size: 12px;
+  }
+
+  .aurelia-total-bar {
+    padding: 16px;
+  }
+
+  .aurelia-timeline-step {
+    font-size: 11px;
+  }
+
+  .aurelia-details-container,
+  .aurelia-orders-container {
+    padding-top: 25px;
+    padding-bottom: 45px;
+  }
+}
+
+/* ==========================================
+   AURELIA - MY ORDERS LAYOUT FIX
+========================================== */
+
+.aurelia-orders-container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 50px 24px 80px;
+  min-height: 65vh;
+}
+
+/* Page heading */
+
+.aurelia-orders-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 35px;
+}
+
+.aurelia-orders-heading h1 {
+  margin: 10px 0;
+  font-family: "Playfair Display", serif;
+  font-size: 38px;
+  font-weight: 500;
+  color: #302b26;
+}
+
+.aurelia-orders-heading p {
+  margin: 0;
+  color: #81766b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.aurelia-refresh-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border: 1px solid #d8cbbb;
+  border-radius: 10px;
+  background: white;
+  color: #403329;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Order cards */
+
+.aurelia-orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.aurelia-order-card {
+  width: 100%;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e9e2d8;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(48, 43, 36, 0.05);
+}
+
+.aurelia-order-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 26px 32px;
+  background: #faf7f2;
+  border-bottom: 1px solid #eee8df;
+}
+
+.aurelia-order-card-header h2 {
+  margin: 8px 0;
+  font-size: 23px;
+  font-weight: 600;
+  color: #302b26;
+}
+
+.aurelia-order-card-header p {
+  margin: 0;
+  color: #81766b;
+  font-size: 12px;
+}
+
+.aurelia-card-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 16px;
+  border-radius: 30px;
+  background: #e8f1e5;
+  color: #447049;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.aurelia-card-status.is-cancelled {
+  background: #fbe9e7;
+  color: #a44740;
+}
+
+.aurelia-order-card-body {
+  padding: 28px 32px;
+}
+
+/* Product row */
+
+.aurelia-line-item {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 18px 0;
+  border-bottom: 1px solid #f0ebe4;
+}
+
+.aurelia-line-image {
+  width: 100px;
+  height: 110px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #f6f1e9;
+}
+
+.aurelia-line-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.aurelia-line-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.aurelia-line-info h3 {
+  margin: 0 0 10px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #302b26;
+}
+
+.aurelia-line-info p {
+  margin: 0 0 6px;
+  font-size: 13px;
+  color: #81766b;
+}
+
+.aurelia-line-price {
+  margin-left: auto;
+  font-size: 16px;
+  font-weight: 600;
+  color: #302b26;
+  white-space: nowrap;
+}
+
+/* Total amount */
+
+.aurelia-total-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 22px;
+  padding: 20px 24px;
+  background: #f8f5ef;
+  border-radius: 12px;
+}
+
+.aurelia-total-bar span {
+  font-size: 14px;
+  color: #6b6053;
+}
+
+.aurelia-total-bar strong {
+  font-size: 23px;
+  color: #302b26;
+}
+
+/* Payment and delivery information */
+
+.aurelia-order-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.aurelia-order-meta-grid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+  padding: 20px;
+  background: #faf8f5;
+  border: 1px solid #f0ebe4;
+  border-radius: 12px;
+}
+
+.aurelia-order-meta-grid span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #81766b;
+  font-size: 12px;
+}
+
+.aurelia-order-meta-grid strong {
+  color: #302b26;
+  font-size: 14px;
+}
+
+.aurelia-order-meta-grid small {
+  font-size: 12px;
+  color: #81766b;
+}
+
+/* Cash on delivery notice */
+
+.aurelia-delivery-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 18px 20px;
+  margin-top: 20px;
+  background: #f8f3e9;
+  border: 1px solid #e9deca;
+  border-radius: 12px;
+  color: #78603d;
+}
+
+.aurelia-delivery-notice p {
+  margin: 6px 0 0;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Actions */
+
+.aurelia-order-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 25px;
+  padding-top: 24px;
+  border-top: 1px solid #eee8df;
+}
+
+.aurelia-order-action-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.aurelia-details-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border: 1px solid #403329;
+  border-radius: 10px;
+  background: #403329;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.aurelia-details-link:hover {
+  background: #5c4938;
+  color: white;
+}
+
+/* Receipt buttons */
+
+.receipt-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.receipt-modern-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 43px;
+  padding: 11px 18px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+  .aurelia-orders-container {
+    padding: 35px 18px 60px;
+  }
+
+  .aurelia-orders-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .aurelia-order-card-header,
+  .aurelia-order-card-body {
+    padding: 22px 20px;
+  }
+
+  .aurelia-order-meta-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .aurelia-order-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .aurelia-order-action-group {
+    width: 100%;
+  }
+
+  .aurelia-line-image {
+    width: 80px;
+    height: 90px;
+  }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 480px) {
+  .aurelia-orders-heading h1 {
+    font-size: 30px;
+  }
+
+  .aurelia-order-card-header h2 {
+    font-size: 20px;
+  }
+
+  .aurelia-line-item {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .aurelia-line-price {
+    width: 100%;
+    margin-left: 0;
+    text-align: right;
+  }
+
+  .aurelia-total-bar {
+    padding: 16px;
+  }
+
+  .aurelia-total-bar strong {
+    font-size: 19px;
+  }
+
+  .receipt-actions {
+    width: 100%;
+  }
+
+  .receipt-actions .receipt-modern-btn {
+    flex: 1;
+  }
+
+  .aurelia-details-link {
+    width: 100%;
+  }
+}
+
+/* ==========================================
+   ORDER HEADER - STATUS AND CANCEL ICON
+========================================== */
+
+.aurelia-order-header-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-left: auto;
+}
+
+.aurelia-cancel-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 36px;
+  height: 36px;
+  padding: 0;
+
+  border: 1px solid #ebd0ce;
+  border-radius: 50%;
+
+  background: #fff5f4;
+  color: #b5443d;
+
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.aurelia-cancel-icon-btn:hover {
+  background: #b5443d;
+  border-color: #b5443d;
+  color: white;
+  transform: scale(1.05);
+}
+
+.aurelia-cancel-icon-btn:focus-visible {
+  outline: 3px solid #e8b5b0;
+  outline-offset: 3px;
+}
+
+/* ==========================================
+   CANCEL CONFIRMATION MODAL
+========================================== */
+
+.aurelia-cancel-warning {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 20px;
+
+  border-radius: 50%;
+  background: #fff0ee;
+  color: #b5443d;
+}
+
+.aurelia-cancel-modal-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+/* ==========================================
+   THREE BUTTONS IN ONE ROW
+========================================== */
+
+.aurelia-order-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+
+  margin-top: 24px;
+  padding-top: 24px;
+
+  border-top: 1px solid #eee8df;
+}
+
+.aurelia-order-action-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.aurelia-order-action-group .receipt-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  width: auto;
+}
+
+.aurelia-order-action-group .check-payment-container {
+  display: flex;
+  align-items: center;
+  margin: 0;
+}
+
+.aurelia-order-action-group .receipt-modern-btn,
+.aurelia-order-action-group .check-payment-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  min-height: 43px;
+  padding: 11px 16px;
+
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.aurelia-order-action-group .receipt-modern-btn {
+  flex: none;
+}
+
+.aurelia-order-actions .aurelia-details-link {
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+/* ==========================================
+   RESPONSIVE BUTTON LAYOUT
+========================================== */
+
+@media (max-width: 768px) {
+  .aurelia-order-header-actions {
+    gap: 8px;
+  }
+
+  .aurelia-cancel-icon-btn {
+    width: 34px;
+    height: 34px;
+  }
+
+  .aurelia-order-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .aurelia-order-action-group {
+    width: 100%;
+  }
+
+  .aurelia-order-action-group .receipt-actions {
+    width: 100%;
+  }
+
+  .aurelia-order-actions .aurelia-details-link {
+    margin-left: 0;
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .aurelia-order-header-actions {
+    gap: 6px;
+  }
+
+  .aurelia-card-status {
+    padding: 7px 10px;
+    font-size: 11px;
+  }
+
+  .aurelia-order-action-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .aurelia-order-action-group .check-payment-container {
+    width: 100%;
+  }
+
+  .aurelia-order-action-group .check-payment-btn {
+    width: 100%;
+  }
+
+  .aurelia-order-action-group .receipt-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .aurelia-order-action-group .receipt-modern-btn {
+    width: 100%;
+    padding: 10px 8px;
+    font-size: 11px;
+  }
+}
+
+/* ==========================================
+   AURELIA - PREMIUM ORDER DETAILS
+========================================== */
+
+.aurelia-details-container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 44px 18px 90px;
+  color: #29231e;
+}
+
+.aurelia-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 26px;
+  color: #806b50;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color .2s ease;
+}
+
+.aurelia-back-link:hover {
+  color: #29231e;
+}
+
+.aurelia-detail-shell {
+  background: #f8f6f2;
+  border: 1px solid #eee9e1;
+  border-radius: 24px;
+  padding: 30px;
+}
+
+.aurelia-detail-hero {
+  padding: 8px 4px 30px;
+  border-bottom: 1px solid #e9e2d9;
+}
+
+.aurelia-hero-top,
+.aurelia-hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.aurelia-overline,
+.aurelia-section-kicker {
+  display: block;
+  color: #9a8061;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.aurelia-hero-content {
+  align-items: flex-end;
+  margin-top: 23px;
+}
+
+.aurelia-hero-content h1 {
+  margin: 0 0 9px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 500;
+  letter-spacing: -.7px;
+  color: #29231e;
+}
+
+.aurelia-hero-content p {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0;
+  color: #8c8074;
+  font-size: 13px;
+}
+
+.aurelia-hero-total {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.aurelia-hero-total span {
+  color: #8c8074;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.aurelia-hero-total strong {
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.aurelia-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border-radius: 30px;
+  background: #e9f1e7;
+  color: #44734a;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.aurelia-status-pill.is-cancelled {
+  background: #fae9e7;
+  color: #ad4e49;
+}
+
+.aurelia-detail-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-top: 25px;
+}
+
+.aurelia-detail-section {
+  background: #fff;
+  border: 1px solid #eeeae4;
+  border-radius: 18px;
+  padding: 27px;
+  box-shadow: 0 5px 24px rgba(45, 34, 24, .025);
+}
+
+.aurelia-section-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.aurelia-section-top h2 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 7px 0 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 24px;
+  font-weight: 500;
+  color: #29231e;
+}
+
+.aurelia-muted-label {
+  color: #9a8f82;
+  font-size: 12px;
+}
+
+/* TRACKING */
+
+.aurelia-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  position: relative;
+  padding: 12px 0 6px;
+}
+
+.aurelia-timeline::before {
+  content: "";
+  position: absolute;
+  top: 35px;
+  left: 16.66%;
+  right: 16.66%;
+  height: 2px;
+  background: #e9e3dc;
+}
+
+.aurelia-timeline-step {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: #a39a90;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.aurelia-timeline-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #f2eee9;
+  border: 3px solid #fff;
+  color: #a39a90;
+  box-shadow: 0 0 0 1px #eee8e0;
+}
+
+.aurelia-timeline-step.is-complete {
+  color: #8c7553;
+  font-weight: 700;
+}
+
+.aurelia-timeline-step.is-complete .aurelia-timeline-circle {
+  background: #8c7553;
+  color: white;
+  box-shadow: 0 0 0 1px #8c7553;
+}
+
+.aurelia-cancel-message {
+  padding: 18px;
+  background: #fff3f1;
+  border-radius: 12px;
+  color: #b54c46;
+  font-size: 14px;
+}
+
+/* PRODUCT ITEMS */
+
+.aurelia-line-item {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 20px 0;
+  border-bottom: 1px solid #f0ece6;
+}
+
+.aurelia-line-image {
+  width: 108px;
+  height: 108px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f7f3ee;
+  border-radius: 12px;
+  overflow: hidden;
+  color: #a48d6d;
+}
+
+.aurelia-line-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.aurelia-line-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.aurelia-line-info h3 {
+  margin: 0 0 10px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 21px;
+  font-weight: 500;
+  color: #30271f;
+}
+
+.aurelia-line-info p {
+  margin: 4px 0;
+  color: #91867a;
+  font-size: 13px;
+}
+
+.aurelia-line-price {
+  color: #30271f;
+  font-size: 17px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.aurelia-total-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding-top: 22px;
+}
+
+.aurelia-total-bar span {
+  color: #7e7368;
+  font-size: 14px;
+}
+
+.aurelia-total-bar strong {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* DELIVERY & PAYMENT */
+
+.aurelia-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.aurelia-info-card {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid #eeeae4;
+  border-radius: 15px;
+  background: #fff;
+}
+
+.aurelia-info-heading {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 20px;
+  color: #8c7553;
+}
+
+.aurelia-info-heading h2 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 21px;
+  font-weight: 500;
+  color: #30271f;
+}
+
+.aurelia-info-card > strong {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.aurelia-info-card > p {
+  margin: 6px 0;
+  color: #82766b;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.aurelia-phone-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.aurelia-info-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 0;
+  border-bottom: 1px solid #f2eee9;
+  font-size: 13px;
+}
+
+.aurelia-info-row span {
+  color: #82766b;
+}
+
+.aurelia-info-row strong {
+  text-align: right;
+  font-weight: 600;
+}
+
+.aurelia-text-paid {
+  color: #3d8151;
+}
+
+.aurelia-text-pending {
+  color: #b27b32;
+}
+
+/* COD NOTICE */
+
+.aurelia-delivery-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px 24px;
+  background: #f2ede5;
+  border: 1px solid #e6dacb;
+  border-radius: 15px;
+  color: #8c7553;
+}
+
+.aurelia-delivery-notice strong {
+  display: block;
+  margin-bottom: 6px;
+  color: #594a39;
+  font-size: 14px;
+}
+
+.aurelia-delivery-notice p {
+  margin: 0;
+  color: #847463;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* RECEIPTS */
+
+.aurelia-receipt-description {
+  margin: -7px 0 20px;
+  color: #877c70;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.aurelia-receipt-section .receipt-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.aurelia-receipt-section .receipt-modern-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 11px 19px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all .2s ease;
+}
+
+.aurelia-receipt-section .receipt-view-btn {
+  background: #fff;
+  color: #8c7553;
+  border: 1px solid #d6c4ae;
+}
+
+.aurelia-receipt-section .receipt-download-btn {
+  background: #30271f;
+  color: white;
+  border: 1px solid #30271f;
+}
+
+.aurelia-receipt-section .receipt-modern-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(45, 34, 24, .1);
+}
+
+.aurelia-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  border: 0;
+  border-radius: 10px;
+  background: #30271f;
+  color: white;
+  cursor: pointer;
+}
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+  .aurelia-details-container {
+    padding: 24px 12px 60px;
+  }
+
+  .aurelia-detail-shell {
+    padding: 14px;
+    border-radius: 16px;
+  }
+
+  .aurelia-detail-hero {
+    padding: 10px 4px 22px;
+  }
+
+  .aurelia-hero-content {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .aurelia-hero-total {
+    align-items: flex-start;
+  }
+
+  .aurelia-detail-section {
+    padding: 19px 15px;
+    border-radius: 14px;
+  }
+
+  .aurelia-section-top h2 {
+    font-size: 21px;
+  }
+
+  .aurelia-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .aurelia-info-card {
+    padding: 18px;
+  }
+
+  .aurelia-line-item {
+    gap: 13px;
+    flex-wrap: wrap;
+  }
+
+  .aurelia-line-image {
+    width: 80px;
+    height: 80px;
+  }
+
+  .aurelia-line-info h3 {
+    font-size: 18px;
+  }
+
+  .aurelia-line-price {
+    margin-left: auto;
+  }
+
+  .aurelia-receipt-section .receipt-actions {
+    flex-direction: column;
+  }
+
+  .aurelia-receipt-section .receipt-modern-btn {
+    width: 100%;
+  }
+}
+
